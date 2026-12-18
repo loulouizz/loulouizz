@@ -1,6 +1,6 @@
 # Hi, I'm Luiz 👋
 
-**Flutter developer building AI products** — RAG, agents, LLM APIs and evals.
+**Flutter developer building AI products**: RAG, agents, LLM APIs and evals.
 
 5 years shipping commercial mobile apps, now focused on AI engineering. Based in Brazil, working remotely.
 
