@@ -6,10 +6,16 @@
 
 ## What I'm building
 
-- **JisikCore**: RAG chatbot over my Korean study notebooks (Gemini, FastAPI, pgvector, Flutter)
-- **KoreanFlashGen**: AI-powered Korean flashcard generator, a paid product
-- **WorkoutPad**: Flutter fitness logger with free-text AI parsing
-- **Podomoro**: Flutter study-session app, published on Google Play
+Most of these are closed source, so here is what each one does and how it is built.
+
+| Project | What it does | Stack | Status |
+|---|---|---|---|
+| **JisikCore** | RAG chatbot that answers Korean questions only from my own study notes | Gemini, FastAPI, pgvector, Supabase, Flutter | Private |
+| **[KoreanFlashGen](https://koreanflashgen.com)** | AI-powered flashcard generator for Korean learners | Next.js, NestJS, Supabase, Stripe | Live, subscription-based |
+| **WorkoutPad** | Turns free-text workout notes into structured data | Flutter, Supabase, LLM API | In development |
+| **[Podomoro](https://play.google.com/store/apps/details?id=com.luizrfcdev.podomoro_bloc)** | Study-session timer based on the Pomodoro technique | Flutter, BLoC, Firebase, Hive | On Google Play |
+
+<img src="https://raw.githubusercontent.com/loulouizz/podomoro/HEAD/assets/823_1x_shots_so.png" width="600" alt="Podomoro timer screen">
 
 ## Stack
 
