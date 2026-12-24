@@ -15,8 +15,6 @@ Most of these are closed source, so here is what each one does and how it is bui
 | **WorkoutPad** | Turns free-text workout notes into structured data | Flutter, Supabase, LLM API | In development |
 | **[Podomoro](https://play.google.com/store/apps/details?id=com.luizrfcdev.podomoro_bloc)** | Study-session timer based on the Pomodoro technique | Flutter, BLoC, Firebase, Hive | On Google Play |
 
-<img src="https://raw.githubusercontent.com/loulouizz/podomoro/HEAD/assets/823_1x_shots_so.png" width="600" alt="Podomoro timer screen">
-
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
