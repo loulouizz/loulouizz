@@ -1,7 +1,5 @@
 # Luiz Figueiredo
 
-**AI Engineering**: retrieval-augmented generation, LLM applications, agents and evals.
-
 Software developer based in Brazil, working remotely, with 5 years of experience shipping commercial applications, including mobile apps in Flutter.
 
 ## Selected projects
