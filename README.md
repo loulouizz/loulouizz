@@ -25,4 +25,4 @@ Portuguese (native) | English (TOEFL iBT 100) | Korean (TOPIK 5)
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/luizfigueiredodev/)
+[LinkedIn](https://www.linkedin.com/in/luizfigueiredodev/) | [luizrfcdev@gmail.com](mailto:luizrfcdev@gmail.com)
