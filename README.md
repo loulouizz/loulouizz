@@ -8,10 +8,10 @@ Most of these are closed source, so here is what each one does and how it is bui
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
-| **JisikCore** | RAG chatbot that answers Korean questions only from my own study notes | Gemini, FastAPI, pgvector, Supabase, Flutter | Private |
-| **WorkoutPad** | Uses an LLM with few-shot examples to turn free-text workout notes into structured data | Flutter, Supabase, LLM API | In development |
-| **[KoreanFlashGen](https://koreanflashgen.com)** | AI-powered flashcard generator for Korean learners | Next.js, NestJS, Supabase, Stripe | Live, subscription-based |
-| **[Podomoro](https://play.google.com/store/apps/details?id=com.luizrfcdev.podomoro_bloc)** | Study-session timer based on the Pomodoro technique | Flutter, BLoC, Firebase, Hive | On Google Play |
+| **[JisikCore](https://github.com/loulouizz/jisikcore-showcase)** | RAG chatbot that answers Korean questions only from my own study notes | Gemini, FastAPI, pgvector, Flutter | Private |
+| **[WorkoutPad](https://github.com/loulouizz/workoutpad-showcase)** | Uses an LLM with few-shot examples to turn free-text workout notes into structured data | Flutter, LLM API | In development |
+| **[KoreanFlashGen](https://github.com/loulouizz/koreanflashgen-showcase)** | AI-powered flashcard generator for Korean learners | Next.js, NestJS, Stripe | Live, subscription-based |
+| **[Podomoro](https://github.com/loulouizz/podomoro-showcase)** | Study-session timer based on the Pomodoro technique | Flutter, BLoC, Firebase, Hive | On Google Play |
 
 ## Technical skills
 
